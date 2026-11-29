@@ -10,7 +10,7 @@ Machine learning model to predict close price of California properties based on 
 
 ## Dataset
 CRMLS (California Regional Multiple Listing Service) files from May 2025 - June 2026
-- Categorical features: City, County , District
+- Categorical features: City, County, District
 - Numerical features: Living Area, Bedrooms, Bathrooms, Lot Size, Year Built, Bed-Bath Ratio, Lot Area Ratio, Age of Property, Relative Size (County)
 
 ## Preprocessing
@@ -35,6 +35,9 @@ CRMLS (California Regional Multiple Listing Service) files from May 2025 - June 
 | Linear Regression (Ridge) | 0.639 | 247,660.13 | 16.74% | 12.07% |
 
 ## Best Results
+- Gradient-boosted Decision Tree model performed the best across most metrics (MAPE, $R^2$, MAE)
+  - Selected LightGBM Decision Tree Model for the Streamlit App
+- Random Forest Performed similarly although with slightly better MdAPE
 
 
 
