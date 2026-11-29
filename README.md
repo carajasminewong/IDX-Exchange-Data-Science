@@ -46,7 +46,7 @@ CRMLS (California Regional Multiple Listing Service) files from May 2025 - June 
 
 ### 1. Clone the Repository & Install Dependencies
 ```bash
-git clone [https://github.com/carajasminewong/](https://github.com/carajasminewong/IDX-Exchange-Data-Science).git
+git clone https://github.com/carajasminewong/IDX-Exchange-Data-Science.git
 cd IDX-Exchange-Data-Science
 
 # Create and activate a virtual environment
