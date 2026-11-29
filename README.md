@@ -40,5 +40,30 @@ CRMLS (California Regional Multiple Listing Service) files from May 2025 - June 
 - Random Forest Performed similarly although with slightly better MdAPE
 
 
+# Setup & Usage
 
+> **Data Privacy Note:** To comply with IDX data confidentiality agreements, raw property transaction CSV files are excluded from this public repository. A pre-trained model artifact (`gb_dt_model.joblib`) is included so the web application can be launched and tested immediately without access to the raw dataset.
 
+### 1. Clone the Repository & Install Dependencies
+```bash
+git clone [https://github.com/carajasminewong/](https://github.com/carajasminewong/IDX-Exchange-Data-Science).git
+cd IDX-Exchange-Data-Science
+
+# Create and activate a virtual environment
+python -m venv .venv
+source .venv/bin/activate        # macOS/Linux
+.venv\Scripts\Activate.ps1       # Windows PowerShell
+
+# Install required packages
+pip install -r requirements.txt
+```
+
+### 2. Launch the Streamlit Web App 
+Navigate to the app folder and start the local Streamlit server using the included pre-trained model:
+
+```bash
+cd streamlit-app
+streamlit run app.py
+```
+
+The application will open in your browser at `http://localhost:8501`. Enter values for **Living Area**, **Bedrooms**, **Bathrooms**, and **Lot Size**, then click **Predict Price** to generate an estimated valuation.
